@@ -1,11 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this list, please cite it as below."
 type: dataset
-title: "Top 20 AI Podcasts for Developers and Builders (2026)"
+title: "Top 19 AI Podcasts for Developers and Builders (2026)"
 authors:
   - given-names: "Maya"
     family-names: "Richardson"
-date-released: 2026-12-25
+date-released: 2026-12-30
 license: CC-BY-4.0
+repository-code: "https://github.com/maya-aireseacher/top-ai-podcasts-developers-2026"
+url: "https://github.com/maya-aireseacher/top-ai-podcasts-developers-2026"
 keywords:
   - "ai podcasts"
