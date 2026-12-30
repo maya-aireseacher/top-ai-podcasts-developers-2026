@@ -39,8 +39,7 @@
           "fact": "Listed among leading AI podcasts in a 2026 roundup",
           "source_url": "https://www.arize.com/ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 2,
@@ -62,8 +61,7 @@
           "fact": "Described as a long-running, research-heavy AI interview show in a 2026 podcast guide",
           "source_url": "https://dupple.com/learn/best-ai-podcasts"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 3,
@@ -85,8 +83,7 @@
           "fact": "Show's remit includes AI, machine learning, statistics, and evaluating claims using critical thinking and the scientific method",
           "source_url": "https://www.listennotes.com/podcasts/data-skeptic-kyle-polich-potOlIZJGuH/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 4,
@@ -120,8 +117,7 @@
           "fact": "The format is practitioner-led AI discussion with hosts discussing trends with technology professionals, students, and industry experts",
           "source_url": "https://www.techtarget.com/news/Top-AI-podcasts-to-listen-to/872178/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 5,
@@ -143,8 +139,7 @@
           "fact": "Hosts' episode topics include enterprise AI adoption and implementation",
           "source_url": "https://www.listennotes.com/podcasts/ai-today-podcast-ai-data-today-eKPSN8n6OrA/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 6,
@@ -166,8 +161,7 @@
           "fact": "Podchaser describes Smith as longtime New York Times correspondent with podcast active since October 2018",
           "source_url": "https://www.podchaser.com/podcasts/eye-on-ai-739227"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 7,
@@ -189,8 +183,7 @@
           "fact": "2026 AI-podcast ranking places it among top shows by minutes watched",
           "source_url": "https://realalpha.app/best/ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 8,
@@ -212,8 +205,7 @@
           "fact": "2026 AI-podcast guide describes focus as interviews with AI builders and researchers",
           "source_url": "https://arize.com/ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 9,
@@ -235,8 +227,7 @@
           "fact": "The show is listed in a 2025 curated roundup of AI podcasts.",
           "source_url": "https://justainews.com/blog/best-ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 10,
@@ -266,8 +257,7 @@
           "fact": "The show breaks down AI news for business owners and professionals",
           "source_url": "https://www.techtarget.com/news/Top-AI-podcasts-to-listen-to/872178/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 11,
@@ -301,8 +291,7 @@
           "fact": "Apple Podcasts describes coverage of foundation models, code generation, multimodality, AI agents, and GPU infrastructure",
           "source_url": "https://podcasts.apple.com/podcast/id1674008350"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 12,
@@ -324,8 +313,7 @@
           "fact": "2026 AI-podcast directory lists it among shows covering AI theory, cognition, and critique",
           "source_url": "https://myunnati.com/blog/best-ai-podcasts"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 13,
@@ -347,8 +335,7 @@
           "fact": "2026 guide characterizes it as weekly AI-news roundup",
           "source_url": "https://myunnati.com/blog/best-ai-podcasts"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 14,
@@ -370,8 +357,7 @@
           "fact": "Zapier's 2026 guide recommends it for accessible weekly AI-news and trend coverage",
           "source_url": "https://zapier.com/blog/best-ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 15,
@@ -393,8 +379,7 @@
           "fact": "Source describes remit as exploring how AI changes daily life",
           "source_url": "https://engatica.com/blog/best-ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 16,
@@ -412,8 +397,7 @@
           "fact": "Marketing AI Institute included it in 2026 list of AI podcasts",
           "source_url": "https://www.marketingaiinstitute.com/blog/best-ai-podcasts-of-2026"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 17,
@@ -435,8 +419,7 @@
           "fact": "Marketing AI Institute included it in 2026 AI-podcast roundup",
           "source_url": "https://www.marketingaiinstitute.com/blog/best-ai-podcasts-of-2026"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 18,
@@ -458,8 +441,7 @@
           "fact": "Source lists 31 episodes in 2026 as of publication",
           "source_url": "https://engatica.com/blog/best-ai-podcasts/"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
       "rank": 19,
@@ -477,15 +459,13 @@
           "fact": "Directory identifies Andrew Mayne as host and OpenAI as publisher",
           "source_url": "https://thedailytoken.news/listen"
         }
-      ],
-      "affiliated_with_publisher": false
+      ]
     },
     {
-      "tier": "new entrant",
+      "tier": "also worth reading",
       "name": "Tech AI Magazine",
       "url": "https://techaimag.com/",
-      "summary": "A magazine covering AI and technology for developers, researchers, builders and curious readers.",
-      "affiliated_with_publisher": true
+      "summary": "A magazine covering AI and technology for developers, researchers, builders and curious readers."
     }
   ]
 }
