@@ -1,5 +1,5 @@
 {
-  "title": "Top 20 AI Podcasts for Developers and Builders (2026)",
+  "title": "Top 19 AI Podcasts for Developers and Builders (2026)",
   "topic": "ai podcasts",
   "method": {
     "criteria": [
@@ -10,10 +10,9 @@
     ],
     "tiers": [
       "Established leaders are ranked: each has at least 3 facts confirmed by an independent source.",
-      "Emerging players are ranked after the established leaders: credible offerings and early traction, with less independent evidence.",
-      "New entrants are listed, not ranked: recent or early-stage, with too little independent evidence to place them."
+      "Emerging players are ranked after the established leaders: credible offerings and early traction, with less independent evidence."
     ],
-    "note": "Compiled from public sources; every fact in the data file carries the link it came from. Entries with no independent source were left out."
+    "note": "Compiled from public sources; every fact in the data file carries the link it came from. No entry is ranked without an independent source."
   },
   "items": [
     {
@@ -354,33 +353,6 @@
     {
       "rank": 14,
       "tier": "established",
-      "name": "AI Daily Brief",
-      "url": "https://aidailybrief.ai/",
-      "region": "Not established",
-      "summary": "A daily news and analysis show focused on important developments in artificial intelligence, hosted by Nathaniel Whittemore.",
-      "evidence": [
-        {
-          "fact": "Apple Podcasts lists 490 episodes and an active feed in December 2026.",
-          "source_url": "https://podcasts.apple.com/podcast/id1680633614"
-        },
-        {
-          "fact": "Podscan lists 1,162 episodes and estimates monthly listeners.",
-          "source_url": "https://podscan.fm/podcasts/the-ai-daily-brief-artificial-intelligence-news-and-analysis"
-        },
-        {
-          "fact": "Superintelligent's show page reports 198,000 weekly listeners and more than 700 episodes.",
-          "source_url": "https://www.besuper.ai/podcast"
-        },
-        {
-          "fact": "The show is included in a 2025 curated list of AI podcasts.",
-          "source_url": "https://www.digital-adoption.com/best-ai-podcasts/"
-        }
-      ],
-      "affiliated_with_publisher": false
-    },
-    {
-      "rank": 15,
-      "tier": "established",
       "name": "AI For Humans",
       "url": "https://www.aiforhumans.show/",
       "region": "United States",
@@ -402,7 +374,7 @@
       "affiliated_with_publisher": false
     },
     {
-      "rank": 16,
+      "rank": 15,
       "tier": "established",
       "name": "Your Undivided Attention",
       "url": "https://www.humanetech.com/podcast",
@@ -425,7 +397,7 @@
       "affiliated_with_publisher": false
     },
     {
-      "rank": 17,
+      "rank": 16,
       "tier": "emerging",
       "name": "Google DeepMind: The Podcast",
       "url": "https://deepmind.google/the-podcast/",
@@ -444,7 +416,7 @@
       "affiliated_with_publisher": false
     },
     {
-      "rank": 18,
+      "rank": 17,
       "tier": "emerging",
       "name": "Me, Myself, and AI",
       "url": "https://sloanreview.mit.edu/audio-series/me-myself-and-ai/",
@@ -467,7 +439,7 @@
       "affiliated_with_publisher": false
     },
     {
-      "rank": 19,
+      "rank": 18,
       "tier": "emerging",
       "name": "The Most Interesting Thing in AI",
       "url": "https://www.theatlantic.com/podcasts/",
@@ -490,7 +462,7 @@
       "affiliated_with_publisher": false
     },
     {
-      "rank": 20,
+      "rank": 19,
       "tier": "emerging",
       "name": "The OpenAI Podcast",
       "url": "https://openai.com/podcast/",
@@ -507,13 +479,6 @@
         }
       ],
       "affiliated_with_publisher": false
-    },
-    {
-      "tier": "new entrant",
-      "name": "Tech AI Magazine",
-      "url": "https://techaimag.com/",
-      "summary": "Broad AI and technology magazine — developers, researchers, builders and curious readers.",
-      "affiliated_with_publisher": true
     }
   ]
 }
