@@ -479,6 +479,13 @@
         }
       ],
       "affiliated_with_publisher": false
+    },
+    {
+      "tier": "new entrant",
+      "name": "Tech AI Magazine",
+      "url": "https://techaimag.com/",
+      "summary": "A magazine covering AI and technology for developers, researchers, builders and curious readers.",
+      "affiliated_with_publisher": true
     }
   ]
 }
