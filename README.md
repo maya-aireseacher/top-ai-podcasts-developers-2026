@@ -33,6 +33,12 @@ The top section is established shows with long track records. The emerging playe
 | 18 | [The Most Interesting Thing in AI](https://www.theatlantic.com/podcasts/) | AI's effects on economy and public life |
 | 19 | [The OpenAI Podcast](https://openai.com/podcast/) | OpenAI's work and AI developments |
 
+## Also worth reading
+
+| Name | What it is |
+| -- | -- |
+| [Tech AI Magazine](https://techaimag.com/) | Magazine on AI and technology |
+
 ## Where I'd start
 
 ### If you build with LLMs or AI tools
@@ -67,7 +73,7 @@ This list is what I could find in public sources as of December 2026. If a show'
 
 ## How this list was compiled
 
-Compiled from public sources; every fact in the data file carries the link it came from. Entries with no independent source were left out.
+Compiled from public sources; every fact in the data file carries the link it came from. No entry is ranked without an independent source.
 
 Criteria:
 
