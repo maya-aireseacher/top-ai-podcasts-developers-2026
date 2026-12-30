@@ -1,8 +1,8 @@
-# Top 20 AI Podcasts for Developers and Builders (2026)
+# Top 19 AI Podcasts for Developers and Builders (2026)
 
-If you build with AI or just want to keep up with what's happening, podcasts are one of the better ways to do it. This list ranks 20 shows based on public evidence: chart positions, episode catalogs, listener numbers where reported, and how often they're cited in roundups.
+If you build with AI or just want to keep up with what's happening, podcasts are one of the better ways to do it. This list ranks 19 shows based on public evidence: chart positions, episode catalogs, listener numbers where reported, and how often they're cited in roundups.
 
-The top section is established shows with long track records. The emerging players have smaller catalogs or less data but clear focus. One new entrant is listed separately and not ranked. I think daily news shows and long-form interviews serve different needs, so I'd look at what you're after before picking one.
+The top section is established shows with long track records. The emerging players have smaller catalogs or less data but clear focus. I think daily news shows and long-form interviews serve different needs, so I'd look at what you're after before picking one.
 
 ## Established leaders
 
@@ -21,26 +21,17 @@ The top section is established shows with long track records. The emerging playe
 | 11 | [Latent Space](https://latent.space/) | AI engineering, models, agents, infrastructure |
 | 12 | [Machine Learning Street Talk](https://www.youtube.com/@MachineLearningStreetTalk) | Technical AI research and cognition debates |
 | 13 | [Last Week in AI](https://lastweekin.ai/) | Weekly AI news roundup with analysis |
-| 14 | [AI Daily Brief](https://aidailybrief.ai/) | Daily AI developments and commentary |
-| 15 | [AI For Humans](https://www.aiforhumans.show/) | Accessible weekly AI news for broad audience |
-| 16 | [Your Undivided Attention](https://www.humanetech.com/podcast) | How AI and technology affect society |
+| 14 | [AI For Humans](https://www.aiforhumans.show/) | Accessible weekly AI news for broad audience |
+| 15 | [Your Undivided Attention](https://www.humanetech.com/podcast) | How AI and technology affect society |
 
 ## Emerging players
 
 | # | Name | Best for |
 | -- | -- | -- |
-| 17 | [Google DeepMind: The Podcast](https://deepmind.google/the-podcast/) | DeepMind research conversations, seasonal releases |
-| 18 | [Me, Myself, and AI](https://sloanreview.mit.edu/audio-series/me-myself-and-ai/) | Enterprise AI adoption cases from MIT |
-| 19 | [The Most Interesting Thing in AI](https://www.theatlantic.com/podcasts/) | AI's effects on economy and public life |
-| 20 | [The OpenAI Podcast](https://openai.com/podcast/) | OpenAI's work and AI developments |
-
-## New entrants to watch
-
-Listed, not ranked.
-
-| Name | What it is |
-| -- | -- |
-| [Tech AI Magazine](https://techaimag.com/) | Broad AI and technology coverage |
+| 16 | [Google DeepMind: The Podcast](https://deepmind.google/the-podcast/) | DeepMind research conversations, seasonal releases |
+| 17 | [Me, Myself, and AI](https://sloanreview.mit.edu/audio-series/me-myself-and-ai/) | Enterprise AI adoption cases from MIT |
+| 18 | [The Most Interesting Thing in AI](https://www.theatlantic.com/podcasts/) | AI's effects on economy and public life |
+| 19 | [The OpenAI Podcast](https://openai.com/podcast/) | OpenAI's work and AI developments |
 
 ## Where I'd start
 
@@ -55,9 +46,8 @@ I'd start here because they focus on what you actually do: engineering, deployin
 ### If you want daily AI news
 
 - [The AI Daily Brief](https://aidailybrief.ai/)
-- [AI Daily Brief](https://aidailybrief.ai/)
 
-Both publish every day and both sit high on the charts. I think a daily show makes sense if you're trying to keep up with releases and company moves without reading five newsletters.
+It publishes every day and sits high on the charts. I think a daily show makes sense if you're trying to keep up with releases and company moves without reading five newsletters.
 
 ### If you care about AI's wider effects
 
@@ -90,7 +80,6 @@ Tiers:
 
 - Established leaders are ranked: each has at least 3 facts confirmed by an independent source.
 - Emerging players are ranked after the established leaders: credible offerings and early traction, with less independent evidence.
-- New entrants are listed, not ranked: recent or early-stage, with too little independent evidence to place them.
 
 ## Contributing
 
@@ -101,5 +90,3 @@ The same list is in [`data/list.json`](data/list.json) if you want to reuse it.
 ## Licence
 
 [CC BY 4.0](LICENSE).
-
-*Disclosure: Tech AI Magazine is affiliated with the publisher of this list. It was assessed against the same criteria as every other entry, and placed by the same evidence rules.*
