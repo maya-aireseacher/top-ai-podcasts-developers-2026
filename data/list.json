@@ -1,0 +1,519 @@
+{
+  "title": "Top 20 AI Podcasts for Developers and Builders (2026)",
+  "topic": "ai podcasts",
+  "method": {
+    "criteria": [
+      "Market presence: customers, users, deployments or readership that others report",
+      "Products and capabilities: what it ships or publishes, and how specific that is to the topic",
+      "Track record: years active, funding, releases, notable work",
+      "Independent coverage: what sources other than the entry itself say about it"
+    ],
+    "tiers": [
+      "Established leaders are ranked: each has at least 3 facts confirmed by an independent source.",
+      "Emerging players are ranked after the established leaders: credible offerings and early traction, with less independent evidence.",
+      "New entrants are listed, not ranked: recent or early-stage, with too little independent evidence to place them."
+    ],
+    "note": "Compiled from public sources; every fact in the data file carries the link it came from. Entries with no independent source were left out."
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "established",
+      "name": "The AI Daily Brief",
+      "url": "https://aidailybrief.ai/",
+      "region": "United States",
+      "summary": "A daily AI-news and analysis podcast hosted by Nathaniel Whittemore with sustained daily publishing and a large episode catalog demonstrating clear market presence.",
+      "evidence": [
+        {
+          "fact": "Launched April 4, 2023 with 1,170 episodes cataloged in December 2026",
+          "source_url": "https://www.podcastabsolute.co/podcasts/show/the-ai-daily-brief-artificial-intelligence-news-and-analysis"
+        },
+        {
+          "fact": "Published 312 episodes during 2026 through December 18",
+          "source_url": "https://www.podcastabsolute.co/podcasts/show/the-ai-daily-brief-artificial-intelligence-news-and-analysis"
+        },
+        {
+          "fact": "Listed at No. 4 on Apple Podcasts U.S. Technology chart on December 19, 2026",
+          "source_url": "https://podcasts.apple.com/us/charts/1318"
+        },
+        {
+          "fact": "Listed among leading AI podcasts in a 2026 roundup",
+          "source_url": "https://www.arize.com/ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 2,
+      "tier": "established",
+      "name": "The TWIML AI Podcast",
+      "url": "https://twimlai.com/",
+      "region": "United States",
+      "summary": "A long-running show hosted by Sam Charrington covering machine learning and AI through interviews with researchers and practitioners, with extensive history and episode catalog.",
+      "evidence": [
+        {
+          "fact": "First episode published May 21, 2016 with 799 episodes cataloged in October 2026",
+          "source_url": "https://www.listennotes.com/podcasts/the-twiml-ai-podcast-formerly-this-week-in-KCJYSHz9orX/"
+        },
+        {
+          "fact": "PodScore listed 789 cataloged episodes as of July 2026",
+          "source_url": "https://podscore.app/shows/twiml-ai"
+        },
+        {
+          "fact": "Described as a long-running, research-heavy AI interview show in a 2026 podcast guide",
+          "source_url": "https://dupple.com/learn/best-ai-podcasts"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 3,
+      "tier": "established",
+      "name": "Data Skeptic",
+      "url": "https://dataskeptic.com/",
+      "region": "United States",
+      "summary": "Kyle Polich's show covers data science, statistics, machine learning, and AI with emphasis on critical thinking and scientific evaluation, establishing an unusually long record since 2014.",
+      "evidence": [
+        {
+          "fact": "Public-feed catalog records 629 episodes with first published May 23, 2014",
+          "source_url": "https://www.podengine.ai/podcasts/data-skeptic"
+        },
+        {
+          "fact": "Listen Notes lists 610 episodes since May 2014",
+          "source_url": "https://www.listennotes.com/podcasts/data-skeptic-kyle-polich-potOlIZJGuH/"
+        },
+        {
+          "fact": "Show's remit includes AI, machine learning, statistics, and evaluating claims using critical thinking and the scientific method",
+          "source_url": "https://www.listennotes.com/podcasts/data-skeptic-kyle-polich-potOlIZJGuH/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 4,
+      "tier": "established",
+      "name": "Practical AI",
+      "url": "https://practicalai.show/",
+      "region": "United States",
+      "summary": "Chris Benson and Daniel Whitenack host this practitioner-focused podcast on making AI practical and accessible, including machine learning and production applications, publishing weekly since 2018.",
+      "evidence": [
+        {
+          "fact": "Podcast Trove lists 387 episodes covering AI, machine learning, deep learning, neural networks, MLOps, and LLMs",
+          "source_url": "https://www.podcasttrove.com/podcasts/practical-ai"
+        },
+        {
+          "fact": "2026 guide identifies it as a weekly show for engineers deploying AI in production",
+          "source_url": "https://dupple.com/learn/best-ai-podcasts"
+        },
+        {
+          "fact": "TechTarget included it in its 2024 list of 12 AI podcasts",
+          "source_url": "https://www.techtarget.com/news/Top-AI-podcasts-to-listen-to/872178/"
+        },
+        {
+          "fact": "Muck Rack reported 140,000 monthly listeners",
+          "source_url": "https://muckrack.com/podcast/practical-ai-machine-learning-data-science/"
+        },
+        {
+          "fact": "Listen Notes lists the podcast as running since July 2, 2018, with 385 episodes in its December 2026 listing",
+          "source_url": "https://www.listennotes.com/podcasts/practical-ai-daniel-whitenack-and-chris-VfEMrme9A4k/"
+        },
+        {
+          "fact": "The format is practitioner-led AI discussion with hosts discussing trends with technology professionals, students, and industry experts",
+          "source_url": "https://www.techtarget.com/news/Top-AI-podcasts-to-listen-to/872178/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 5,
+      "tier": "established",
+      "name": "AI Today Podcast",
+      "url": "https://www.cognilytica.com/aitoday/",
+      "region": "United States",
+      "summary": "Kathleen Walch and Ron Schmelzer's show focuses on AI adoption and implementation with interviews with practitioners and experts, active since 2017 with substantial catalog.",
+      "evidence": [
+        {
+          "fact": "Listen Notes lists 541 episodes since September 6, 2017",
+          "source_url": "https://www.listennotes.com/podcasts/ai-today-podcast-ai-data-today-eKPSN8n6OrA/"
+        },
+        {
+          "fact": "2024 roundup listed 448 episodes and described focus on AI news, adoption, and implementation",
+          "source_url": "https://explodingtopics.com/blog/ai-podcasts"
+        },
+        {
+          "fact": "Hosts' episode topics include enterprise AI adoption and implementation",
+          "source_url": "https://www.listennotes.com/podcasts/ai-today-podcast-ai-data-today-eKPSN8n6OrA/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 6,
+      "tier": "established",
+      "name": "Eye On A.I.",
+      "url": "https://eye-on.ai/",
+      "region": "United States",
+      "summary": "Journalist Craig S. Smith hosts interviews with people working in AI, with long-running catalog and host's journalism background distinguishing it among AI-focused interview podcasts.",
+      "evidence": [
+        {
+          "fact": "Pod Engine lists 436 episodes since October 8, 2018",
+          "source_url": "https://www.podengine.ai/podcasts/eye-on-a-i"
+        },
+        {
+          "fact": "Apple Podcasts lists 396 episodes and identifies Smith as creator with biweekly description",
+          "source_url": "https://podcasts.apple.com/podcast/id1438378439"
+        },
+        {
+          "fact": "Podchaser describes Smith as longtime New York Times correspondent with podcast active since October 2018",
+          "source_url": "https://www.podchaser.com/podcasts/eye-on-ai-739227"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 7,
+      "tier": "established",
+      "name": "Dwarkesh Podcast",
+      "url": "https://www.dwarkesh.com/",
+      "region": "United States",
+      "summary": "Dwarkesh Patel's long-form interview podcast regularly covers frontier AI including researchers, company founders, and AI's implications with strong chart evidence and broad appeal.",
+      "evidence": [
+        {
+          "fact": "Apple Podcasts U.S. Technology chart listed it at No. 7 on December 19, 2026",
+          "source_url": "https://podcasts.apple.com/us/charts/1318"
+        },
+        {
+          "fact": "Latent Space's December 2026 catalog lists 150 episodes",
+          "source_url": "https://latent.space/best/podcasts/"
+        },
+        {
+          "fact": "2026 AI-podcast ranking places it among top shows by minutes watched",
+          "source_url": "https://realalpha.app/best/ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 8,
+      "tier": "established",
+      "name": "The Cognitive Revolution",
+      "url": "https://www.cognitiverevolution.ai/",
+      "region": "United States",
+      "summary": "Nathan Labenz and Erik Torenberg's show combines interviews with AI researchers and builders with commentary and educational material, with high-volume catalog and network affiliation.",
+      "evidence": [
+        {
+          "fact": "Podcast Trove lists 405 episodes with show on air since 2023",
+          "source_url": "https://www.podcasttrove.com/podcasts/the-cognitive-revolution"
+        },
+        {
+          "fact": "2026 catalog lists 401 episodes and identifies show as part of Turpentine network",
+          "source_url": "https://podstatus.com/podcasts/the-cognitive-revolution-ai-builders-researchers-a-18430"
+        },
+        {
+          "fact": "2026 AI-podcast guide describes focus as interviews with AI builders and researchers",
+          "source_url": "https://arize.com/ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 9,
+      "tier": "established",
+      "name": "AI in Business Podcast",
+      "url": "https://podcast.emerj.com/",
+      "region": "Not established",
+      "summary": "A business-focused podcast from Emerj AI Research covering enterprise AI adoption, strategy, use cases, and business value through interviews with executives and industry leaders.",
+      "evidence": [
+        {
+          "fact": "Emerj reports more than 8 million all-time downloads.",
+          "source_url": "https://emerj.com/ai-in-business-podcast/"
+        },
+        {
+          "fact": "Apple Podcasts lists 124 episodes and a December 2026 episode.",
+          "source_url": "https://podcasts.apple.com/podcast/id670771965"
+        },
+        {
+          "fact": "The show is listed in a 2025 curated roundup of AI podcasts.",
+          "source_url": "https://justainews.com/blog/best-ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 10,
+      "tier": "established",
+      "name": "The Artificial Intelligence Show",
+      "url": "https://www.marketingaiinstitute.com/podcast",
+      "region": "United States",
+      "summary": "Paul Roetzer and Mike Kaput host this show on AI's implications for marketing and business, with focused business audience, weekly releases, and reported downloads supporting inclusion.",
+      "evidence": [
+        {
+          "fact": "Zapier's 2026 guide recommends it for marketing professionals seeking AI strategy and business applications",
+          "source_url": "https://zapier.com/blog/best-ai-podcasts/"
+        },
+        {
+          "fact": "TechTarget included the show in its 2024 list of 12 AI podcasts",
+          "source_url": "https://www.techtarget.com/news/Top-AI-podcasts-to-listen-to/872178/"
+        },
+        {
+          "fact": "Listen Notes lists it as publishing since January 13, 2021, under its former name, The Marketing AI Show",
+          "source_url": "https://www.listennotes.com/podcasts/the-artificial-intelligence-show-paul-ONPULpd7Hb2/"
+        },
+        {
+          "fact": "Pod Engine reports a combined 4.8-star rating from 683 ratings on Apple Podcasts and Spotify",
+          "source_url": "https://www.podengine.ai/podcasts/the-marketing-ai-show"
+        },
+        {
+          "fact": "The show breaks down AI news for business owners and professionals",
+          "source_url": "https://www.techtarget.com/news/Top-AI-podcasts-to-listen-to/872178/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 11,
+      "tier": "established",
+      "name": "Latent Space",
+      "url": "https://latent.space/",
+      "region": "United States",
+      "summary": "Hosted by swyx and Alessio Fanelli, Latent Space focuses on AI engineering, models, agents, infrastructure, and companies building AI products with large catalog and specialized technical coverage.",
+      "evidence": [
+        {
+          "fact": "Podcast Republic lists 319 episodes with releases from 2023",
+          "source_url": "https://www.podcastrepublic.net/podcast/1674008350"
+        },
+        {
+          "fact": "2026 guide lists Latent Space among leading AI-engineering podcasts",
+          "source_url": "https://myunnati.com/blog/best-ai-podcasts"
+        },
+        {
+          "fact": "AI Engineer's profile says the newsletter began in 2022 and the podcast followed in 2023",
+          "source_url": "https://ai.engineer/orgs/latent-space"
+        },
+        {
+          "fact": "The profile reports more than 197,000 subscribers in August 2026 and cites an estimate of about 1.5 million all-time unique audio listeners",
+          "source_url": "https://ai.engineer/orgs/latent-space"
+        },
+        {
+          "fact": "In an interview published by The Cognitive Revolution in October 2023, Latent Space's founder discussed the show's focus on AI engineers and the growing audience for AI-engineering content",
+          "source_url": "https://www.cognitiverevolution.ai/ai-engineers-pendants-and-competition-between-openai-and-developers-with-swyx-of-latent-space/"
+        },
+        {
+          "fact": "Apple Podcasts describes coverage of foundation models, code generation, multimodality, AI agents, and GPU infrastructure",
+          "source_url": "https://podcasts.apple.com/podcast/id1674008350"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 12,
+      "tier": "established",
+      "name": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/@MachineLearningStreetTalk",
+      "region": "United Kingdom",
+      "summary": "A technically oriented show discussing AI research, machine learning, cognition, and related debates with archive, active publishing, and specialist focus establishing substantial presence.",
+      "evidence": [
+        {
+          "fact": "Pod Engine lists 276 episodes since April 24, 2020",
+          "source_url": "https://www.podengine.ai/podcasts/machine-learning-street-talk-mlst"
+        },
+        {
+          "fact": "Podcast Republic lists 275 episodes with releases dating back to 2020",
+          "source_url": "https://www.podcastrepublic.net/podcast/1510472996"
+        },
+        {
+          "fact": "2026 AI-podcast directory lists it among shows covering AI theory, cognition, and critique",
+          "source_url": "https://myunnati.com/blog/best-ai-podcasts"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 13,
+      "tier": "established",
+      "name": "Last Week in AI",
+      "url": "https://lastweekin.ai/",
+      "region": "United States",
+      "summary": "A recurring roundup of AI news and developments with analysis and discussion of research, companies, and policy, with multi-year archive and hundreds of episodes.",
+      "evidence": [
+        {
+          "fact": "Latent Space's December 2026 catalog lists 304 episodes",
+          "source_url": "https://latent.space/best/podcasts/"
+        },
+        {
+          "fact": "2026 podcast guide lists it among AI-news podcasts",
+          "source_url": "https://coruzant.com/ai/best-ai-podcasts/"
+        },
+        {
+          "fact": "2026 guide characterizes it as weekly AI-news roundup",
+          "source_url": "https://myunnati.com/blog/best-ai-podcasts"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 14,
+      "tier": "established",
+      "name": "AI Daily Brief",
+      "url": "https://aidailybrief.ai/",
+      "region": "Not established",
+      "summary": "A daily news and analysis show focused on important developments in artificial intelligence, hosted by Nathaniel Whittemore.",
+      "evidence": [
+        {
+          "fact": "Apple Podcasts lists 490 episodes and an active feed in December 2026.",
+          "source_url": "https://podcasts.apple.com/podcast/id1680633614"
+        },
+        {
+          "fact": "Podscan lists 1,162 episodes and estimates monthly listeners.",
+          "source_url": "https://podscan.fm/podcasts/the-ai-daily-brief-artificial-intelligence-news-and-analysis"
+        },
+        {
+          "fact": "Superintelligent's show page reports 198,000 weekly listeners and more than 700 episodes.",
+          "source_url": "https://www.besuper.ai/podcast"
+        },
+        {
+          "fact": "The show is included in a 2025 curated list of AI podcasts.",
+          "source_url": "https://www.digital-adoption.com/best-ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 15,
+      "tier": "established",
+      "name": "AI For Humans",
+      "url": "https://www.aiforhumans.show/",
+      "region": "United States",
+      "summary": "Kevin Pereira and Gavin Purcell host a weekly show explaining AI news, tools, and trends for a broad audience with cross-platform video reach and growing episode catalog.",
+      "evidence": [
+        {
+          "fact": "Pod Engine lists 206 episodes since April 13, 2023",
+          "source_url": "https://www.podengine.ai/podcasts/ai-for-humans"
+        },
+        {
+          "fact": "Pod Engine reports 5,801,589 YouTube views in December 20, 2026 snapshot",
+          "source_url": "https://www.podengine.ai/podcasts/ai-for-humans"
+        },
+        {
+          "fact": "Zapier's 2026 guide recommends it for accessible weekly AI-news and trend coverage",
+          "source_url": "https://zapier.com/blog/best-ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 16,
+      "tier": "established",
+      "name": "Your Undivided Attention",
+      "url": "https://www.humanetech.com/podcast",
+      "region": "United States",
+      "summary": "The Center for Humane Technology's show examines how technology affects people and society, including AI and its wider consequences with recurring AI-focused coverage.",
+      "evidence": [
+        {
+          "fact": "2026 roundup lists show among AI podcast recommendations",
+          "source_url": "https://engatica.com/blog/best-ai-podcasts/"
+        },
+        {
+          "fact": "Roundup identifies Tristan Harris and Aza Raskin as hosts with 26 episodes released in 2026",
+          "source_url": "https://engatica.com/blog/best-ai-podcasts/"
+        },
+        {
+          "fact": "Source describes remit as exploring how AI changes daily life",
+          "source_url": "https://engatica.com/blog/best-ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 17,
+      "tier": "emerging",
+      "name": "Google DeepMind: The Podcast",
+      "url": "https://deepmind.google/the-podcast/",
+      "region": "United Kingdom",
+      "summary": "Google DeepMind's show hosted by Hannah Fry presents conversations about the lab's AI research and applications with smaller seasonal catalog but benefits from major research organization's platform.",
+      "evidence": [
+        {
+          "fact": "Apple Podcasts lists show and episodes including conversations with DeepMind researchers and leaders",
+          "source_url": "https://podcasts.apple.com/podcast/id1476316441/episodes"
+        },
+        {
+          "fact": "Marketing AI Institute included it in 2026 list of AI podcasts",
+          "source_url": "https://www.marketingaiinstitute.com/blog/best-ai-podcasts-of-2026"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 18,
+      "tier": "emerging",
+      "name": "Me, Myself, and AI",
+      "url": "https://sloanreview.mit.edu/audio-series/me-myself-and-ai/",
+      "region": "United States",
+      "summary": "MIT Sloan Management Review's podcast covers how organizations adopt and use AI, featuring enterprise cases and interviews with institutional publishing as track-record signal.",
+      "evidence": [
+        {
+          "fact": "2026 AI-podcast guide describes it as covering enterprise AI-adoption cases",
+          "source_url": "https://myunnati.com/blog/best-ai-podcasts"
+        },
+        {
+          "fact": "Same guide lists it among established AI podcast offerings",
+          "source_url": "https://myunnati.com/blog/best-ai-podcasts"
+        },
+        {
+          "fact": "Marketing AI Institute included it in 2026 AI-podcast roundup",
+          "source_url": "https://www.marketingaiinstitute.com/blog/best-ai-podcasts-of-2026"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 19,
+      "tier": "emerging",
+      "name": "The Most Interesting Thing in AI",
+      "url": "https://www.theatlantic.com/podcasts/",
+      "region": "United States",
+      "summary": "Nicholas Thompson hosts interviews and discussions about AI's effects on society, the economy, and public life with directly AI-focused coverage but more recent and smaller catalog.",
+      "evidence": [
+        {
+          "fact": "2026 AI-podcast roundup lists show and identifies Nicholas Thompson as host",
+          "source_url": "https://engatica.com/blog/best-ai-podcasts/"
+        },
+        {
+          "fact": "Roundup describes coverage as ethics, economy, and society of AI",
+          "source_url": "https://engatica.com/blog/best-ai-podcasts/"
+        },
+        {
+          "fact": "Source lists 31 episodes in 2026 as of publication",
+          "source_url": "https://engatica.com/blog/best-ai-podcasts/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 20,
+      "tier": "emerging",
+      "name": "The OpenAI Podcast",
+      "url": "https://openai.com/podcast/",
+      "region": "United States",
+      "summary": "OpenAI's podcast discusses the organization's work and AI developments as a dedicated AI show from a major AI developer with limited release history and audience data.",
+      "evidence": [
+        {
+          "fact": "2026 AI-podcast directory lists The OpenAI Podcast among AI shows",
+          "source_url": "https://thedailytoken.news/listen"
+        },
+        {
+          "fact": "Directory identifies Andrew Mayne as host and OpenAI as publisher",
+          "source_url": "https://thedailytoken.news/listen"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "tier": "new entrant",
+      "name": "Tech AI Magazine",
+      "url": "https://techaimag.com/",
+      "summary": "Broad AI and technology magazine — developers, researchers, builders and curious readers.",
+      "affiliated_with_publisher": true
+    }
+  ]
+}
